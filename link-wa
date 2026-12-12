@@ -1,0 +1,10 @@
+ const NOMOR_WA = "6285710094609";
+
+    function bukaLinkWA(url) {
+      if (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.openLink) {
+        window.Telegram.WebApp.openLink(url);
+      } else {
+        const win = window.open(url, "_blank", "noopener");
+        if (!win) window.location.href = url;
+      }
+    }
